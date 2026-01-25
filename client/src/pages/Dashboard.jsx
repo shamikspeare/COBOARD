@@ -16,7 +16,7 @@ const Dashboard = () => {
   // Redirect if not authenticated
   useEffect(() => {
     if (isLoading) return;
-    if (!authUser) navigate('/login');
+    if (!authUser) navigate('/signup');
   }, [authUser, isLoading, navigate]);
 
   if (isLoading) return (
