@@ -1,5 +1,6 @@
 import express from 'express'
 import authRouter from './routes/authRouter.js';
+import whiteboardRouter from './routes/whiteboardRouter.js';
 import dotenv from 'dotenv';
 import cookieParser from 'cookie-parser';
 import cors from 'cors';
@@ -19,6 +20,7 @@ app.use(cors({
 
 // middleware calling routes
 app.use('/api/auth', authRouter);
+app.use('/api/whiteboard', whiteboardRouter);
 
 app.listen(PORT, () =>{
     connectDB();

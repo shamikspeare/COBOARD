@@ -1,17 +1,22 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import useAuth from '../hooks/useAuth';
+import useFetchWhiteboards from '../hooks/useFetchWhiteboards';
 import { useNavigate } from 'react-router-dom';
 import LogoutButton from '../components/LogoutButton';
+import CreateBoardButton from '../components/CreateBoardButton';
 import { User, Plus, LayoutGrid } from 'lucide-react';
+import WhiteboardCards from '../components/WhiteboardCards';
 
 const Dashboard = () => {
 
   const navigate = useNavigate();
-  const { data: authUser, isLoading } = useAuth();
-
+  const { data: authUser, isLoading} = useAuth();
+  const {data:userWhiteboards} = useFetchWhiteboards();
+  
   const handleProfileClick = () => {
     navigate('/profile');
   } 
+  
 
   // Redirect if not authenticated
   useEffect(() => {
@@ -53,12 +58,10 @@ const Dashboard = () => {
         {/* Whiteboards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           
-          <button className="w-1/2 aspect-square flex items-center justify-center bg-yellow-400 hover:bg-yellow-500 text-gray-900 rounded-full shadow-lg active:scale-95 group">
-            <Plus className="w-20 h-20" />
-          </button>
+          <CreateBoardButton />
 
-          {/* 2. Your Backend Data Will Render Here */}
-          {/* whiteboards.map((board) => ( <WhiteboardCard key={board._id} data={board} /> )) */}
+          {userWhiteboards?.map((board) => (
+             <WhiteboardCards key={board._id} board={board} /> ))}
                
         </div>
       </main>

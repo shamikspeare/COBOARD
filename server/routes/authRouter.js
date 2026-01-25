@@ -10,4 +10,5 @@ router.post('/verify-email',verifyEmail);
 router.post('/login', login);
 router.post('/logout', logout);
 router.get('/me', protectRoute, getMe);
+
 export default router;

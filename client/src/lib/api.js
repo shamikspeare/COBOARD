@@ -32,3 +32,18 @@ export const fetchAuthUser = async () => {
     return null;
   }
 }
+
+export const createWhiteboard = async (title) => {
+  const response = await axiosInstance.post("/whiteboard/create", { title });
+  return response.data;
+}
+
+export const fetchWhiteboards = async () =>{
+  const respose = await axiosInstance.get("/whiteboard/user-whiteboards");
+  return respose.data;
+}
+
+export const deleteWhiteboard = async (roomId) => {
+  const response = await axiosInstance.delete(`/whiteboard/delete/${roomId}`);
+  return response.data;
+}

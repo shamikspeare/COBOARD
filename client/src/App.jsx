@@ -4,6 +4,7 @@ import VerifyEmailPage from "./pages/VerifyEmailPage.jsx";
 import LoginPage from "./pages/LoginPage.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
 import ProfilePage from './pages/ProfilePage.jsx';
+import Whiteboard from './pages/Whiteboard.jsx';
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
         <Route path="/login" element={<LoginPage />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/profile" element={<ProfilePage />} />
+        <Route path="/whiteboard/:id" element={<Whiteboard />} />
       </Routes>
     </>
   )
