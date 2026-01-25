@@ -1,16 +1,13 @@
-import { useMutation} from "@tanstack/react-query";
+import { useMutation, useQueryClient} from "@tanstack/react-query";
 import { verifyEmail } from "../lib/api"
 
 const useVerifyEmail = () => {
-    //const queryClient = useQueryClient();
-    //const navigate = useNavigate();
+    const queryClient = useQueryClient();
 
     const {mutate, isPending, error} = useMutation({
         mutationFn: verifyEmail,
-        onSuccess: () => {
-            // Invalidate or refetch queries if needed
-            //queryClient.invalidateQueries({ queryKey: ['authUser'] });
-            //navigate('/dashboard')
+        onSuccess: (data) => {
+            queryClient.invalidateQueries({ queryKey: ['authUser'], data });
             console.log("SUCCESS! Email verified:"); 
             alert("Email verified successfully!");; 
         },

@@ -1,5 +1,5 @@
 import express from 'express';
-import { signup, verifyEmail, getMe } from '../controllers/authController.js';
+import { signup, verifyEmail, login, logout , getMe } from '../controllers/authController.js';
 import { protectRoute } from '../middleware/auth.middleware.js';
 
 
@@ -7,5 +7,7 @@ const router = express.Router();
 
 router.post('/signup', signup);
 router.post('/verify-email',verifyEmail);
+router.post('/login', login);
+router.post('/logout', logout);
 router.get('/me', protectRoute, getMe);
 export default router;
