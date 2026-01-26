@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import useAuth from '../hooks/Auth/useAuth';
-import useFetchWhiteboards from '../hooks/useFetchWhiteboards';
+import useFetchWhiteboards from '../hooks/Dashboard/useFetchWhiteboards';
 import { useNavigate } from 'react-router-dom';
 import LogoutButton from '../components/Dashboard/LogoutButton';
 import CreateBoardButton from '../components/Dashboard/CreateBoardButton';

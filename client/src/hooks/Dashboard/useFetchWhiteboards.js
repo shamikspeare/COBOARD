@@ -1,4 +1,4 @@
-import { fetchWhiteboards } from "../lib/api";
+import { fetchWhiteboards } from "../../lib/api";
 import { useQuery} from "@tanstack/react-query";
 
 const useFetchWhiteboards = () => {
