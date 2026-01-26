@@ -1,5 +1,5 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { verifyEmail } from "../lib/api"
+import { verifyEmail } from "../../lib/api"
 
 const useVerifyEmail = () => {
     const queryClient = useQueryClient();

@@ -1,5 +1,5 @@
 import { useQuery} from "@tanstack/react-query";
-import { fetchAuthUser } from "../lib/api";
+import { fetchAuthUser } from "../../lib/api";
 
 const useAuth = () => {
     return useQuery({

@@ -1,6 +1,6 @@
 import React from 'react';
 import { ExternalLink, Calendar,Trash2, Loader2 } from 'lucide-react';
-import useDeleteWhiteboard from '../hooks/useDeleteWhiteboard';
+import useDeleteWhiteboard from '../../hooks/Dashboard/useDeleteWhiteboard';
 
 const WhiteboardCards = ({ board }) => {
   // Format the date to look clean (e.g., "Jan 25, 2026")

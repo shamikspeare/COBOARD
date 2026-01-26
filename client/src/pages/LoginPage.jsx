@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import useLogin from '../hooks/useLogin';
+import useLogin from '../hooks/Auth/useLogin';
 import { LogIn } from 'lucide-react';
 
 const LoginPage = () => {

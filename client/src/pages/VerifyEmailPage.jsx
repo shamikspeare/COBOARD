@@ -1,7 +1,7 @@
 import { useEffect, useState, useRef } from 'react';
 import { useSearchParams, useNavigate } from "react-router-dom";
-import useVerifyEmail from '../hooks/useVerifyEmail';
-import Counter from '../components/Counter';
+import useVerifyEmail from '../hooks/Auth/useVerifyEmail';
+import Counter from '../components/Auth/Counter';
 import { Mail } from 'lucide-react';
 
 const VerifyEmailPage = () => {

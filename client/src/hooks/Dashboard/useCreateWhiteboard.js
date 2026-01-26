@@ -1,5 +1,5 @@
 import { useMutation} from "@tanstack/react-query";
-import { createWhiteboard} from "../lib/api";
+import { createWhiteboard} from "../../lib/api";
 
 const useCreateWhiteboard = () => {
     

@@ -1,5 +1,5 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { deleteWhiteboard} from "../lib/api"
+import { deleteWhiteboard} from "../../lib/api"
 
 const useDeleteWhiteboard = () => {
     const queryClient = useQueryClient();
