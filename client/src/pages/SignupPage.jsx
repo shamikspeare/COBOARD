@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import useSignup from '../hooks/Auth/useSignup';
+import useSignup from '../hooks/auth/useSignup';
 import { useNavigate, Link } from 'react-router-dom';
 import { UserPlus } from 'lucide-react';
 

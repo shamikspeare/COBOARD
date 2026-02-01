@@ -1,11 +1,11 @@
 import { useEffect } from 'react';
-import useAuth from '../hooks/Auth/useAuth';
-import useFetchWhiteboards from '../hooks/Dashboard/useFetchWhiteboards';
+import useAuth from '../hooks/auth/useAuth';
+import useFetchWhiteboards from '../hooks/dashboard/useFetchWhiteboards';
 import { useNavigate } from 'react-router-dom';
-import LogoutButton from '../components/Dashboard/LogoutButton';
-import CreateBoardButton from '../components/Dashboard/CreateBoardButton';
+import LogoutButton from '../components/dashboard/LogoutButton';
+import CreateBoardButton from '../components/dashboard/CreateBoardButton';
 import { User, Plus, LayoutGrid } from 'lucide-react';
-import WhiteboardCards from '../components/Dashboard/WhiteboardCards';
+import WhiteboardCards from '../components/dashboard/WhiteboardCards';
 
 const Dashboard = () => {
 

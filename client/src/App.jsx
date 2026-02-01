@@ -16,7 +16,7 @@ function App() {
         <Route path="/login" element={<LoginPage />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/profile" element={<ProfilePage />} />
-        <Route path="/whiteboard/:id" element={<Whiteboard />} />
+        <Route path="/whiteboard/:roomId" element={<Whiteboard />} />
       </Routes>
     </>
   )

@@ -1,6 +1,6 @@
 import {useState} from 'react';
 import { Plus, Loader2 } from 'lucide-react';
-import useCreateWhiteboard from '../../hooks/Dashboard/useCreateWhiteboard';
+import useCreateWhiteboard from '../../hooks/dashboard/useCreateWhiteboard';
 import CreateModal from './CreateModal';
 
 const CreateBoardButton = () => {

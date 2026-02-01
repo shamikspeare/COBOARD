@@ -1,5 +1,5 @@
 import React from 'react';
-import useLogout from '../../hooks/Auth/useLogout';
+import useLogout from '../../hooks/auth/useLogout';
 import { useNavigate } from 'react-router-dom';
 import { LogOut } from 'lucide-react';
 
